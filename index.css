@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    @apply bg-darker text-slate-100;
+  }
+}
+
+.glass-panel {
+  @apply bg-dark/60 backdrop-blur-md border border-slate-700/50 shadow-xl rounded-2xl;
+}
